@@ -1,1 +1,1 @@
-Dev Team
+Note who is in your team and the title of the game.
